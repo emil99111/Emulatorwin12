@@ -1,0 +1,7 @@
+# WINDOWS 12 BETA POWERED BY ELITWTF_
+
+Projekt Windows 12, zostal stworzony w celach eksperymentywnych i edukacyjnych. Prosilbym nie kopiować.
+
+# LICENCJA DOSAMOŚCI:
+
+PODCZAS STARTU WINDOWSA POJAWI SIE KOMUNIKAT ZE TO MY JESTESMY FIRMĄ KTÓRA GO STWORZYA I TO JEST WERSJA EDUKACYJNA!
